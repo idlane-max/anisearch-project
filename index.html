@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniSearch</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AnimeSearch 🎌</div>
+        <nav>
+            <a href="index.html" class="active">Catalogue</a>
+            <a href="watchlist.html">Ma Liste <span id="count-favoris">(0)</span></a>
+        </nav>
+    </header>
+
+    <section id="hero-banner" class="hero">
+    <div class="hero-content">
+        <h2 id="hero-title">L'animé du moment</h2>
+        <p id="hero-synopsis">Découvre les dernières pépites...</p>
+        <button id="hero-btn" class="action-btn">Voir la fiche</button>
+    </div>
+
+</section>
+
+    <section class="search-section">
+        <div class="container">
+            <h1>Trouve ton prochain animé</h1>
+                
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Naruto, One Piece, Attack on Titan...">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="filters">
+                <select id="filter-type">
+                    <option value="anime">Anime</option>
+                    <option value="manga">Manga</option>
+                </select>
+
+                <select id="filter-status">
+                    <option value="">Tout statut</option>
+                    <option value="airing">En cours</option>
+                    <option value="complete">Terminé</option>
+                    <option value="upcoming">À venir</option>
+                </select>
+            
+            <select id="sort-by">
+                <option value="popularity">Popularité</option>
+                <option value="score">Note</option>
+                <option value="aired">Date de sortie</option>
+            </select>
+
+            <button id="apply-filters-btn" class="filter-btn">Appliquer</button>
+        </div>
+    </section>
+
+    <main class="container">
+            <h2 id="results-title">Tendances du moment</h2>
+            
+            <div id="anime-grid" class="grid">
+                <p>Chargement des animés...</p>
+            </div>
+    </main>
+    
+    <div id="toast">Une notification...</div>
+    
+    <footer>
+        <div class="container">
+            <p>Projet AniSearch 🎌 - Réalisé par Essoh Sam Dilane</p>
+            <p class="footer-sub">Données fournies par l'API Jikan (Unofficial MyAnimeList API)</p>
+        </div>
+    </footer>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/index.js"></script>
+
+    
+</body>
+</html>

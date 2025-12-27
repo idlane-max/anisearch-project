@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails de l'animé</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AniSearch 🎌</div>
+        <nav>
+            <a href="index.html">Catalogue</a>
+            <a href="watchlist.html">Ma Liste <span id="count-favoris">(0)</span></a>
+        </nav>
+    </header>
+
+    <main class="container details-page">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Retour</a>
+
+        <div id="anime-details" class="details-content">
+            <p>Chargement des infos...</p>
+        </div>
+    </main>
+
+    <div id="toast">Une notification...</div>
+
+    <footer>
+        <div class="container">
+            <p>Projet AniSearch 🎌 - Réalisé par Essoh Sam Dilane</p>
+            <p class="footer-sub">Données fournies par l'API Jikan (Unofficial MyAnimeList API)</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+     <script src="js/storage.js"></script>
+    <script src="js/details.js"></script> 
+</body>
+</html>
